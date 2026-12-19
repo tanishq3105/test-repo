@@ -68,7 +68,7 @@ app.get("/", (req, res) => {
       <form id="report-form">
         <textarea id="text" name="text" placeholder="Describe the report you want..." required></textarea>
         <button type="submit">Generate Report</button>
-        <p id="status" role="status"></p>
+        <p id="status"></p>
       </form>
     </main>
     <script>
