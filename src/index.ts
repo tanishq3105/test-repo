@@ -23,15 +23,15 @@ app.get("/", (req, res) => {
         display: grid;
         place-items: center;
         font-family: Arial, sans-serif;
-        background: #f4f6f8;
-        color: #1f2933;
+        background: #ffffff;
+        color: #450a0a;
       }
       main {
         width: min(520px, calc(100% - 32px));
         padding: 32px;
         border-radius: 12px;
-        background: white;
-        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        background: #ffffff;
+        box-shadow: 0 8px 30px rgba(127, 29, 29, 0.12);
       }
       h1 { margin: 0 0 20px; font-size: 28px; }
       textarea {
@@ -40,18 +40,20 @@ app.get("/", (req, res) => {
         margin-bottom: 12px;
         padding: 12px;
         resize: vertical;
-        border: 1px solid #ccd3da;
+        border: 1px solid #fecaca;
         border-radius: 8px;
         font: inherit;
+        background: #ffffff;
+        color: #450a0a;
       }
-      textarea:focus { outline: 2px solid #2563eb; border-color: transparent; }
+      textarea:focus { outline: 2px solid #dc2626; border-color: transparent; }
       button {
         width: 100%;
         padding: 12px;
         border: 0;
         border-radius: 8px;
-        background: #2563eb;
-        color: white;
+        background: #dc2626;
+        color: #ffffff;
         font: inherit;
         font-weight: bold;
         cursor: pointer;
@@ -66,7 +68,7 @@ app.get("/", (req, res) => {
       <form id="report-form">
         <textarea id="text" name="text" placeholder="Describe the report you want..." required></textarea>
         <button type="submit">Generate Report</button>
-        <p id="status" role="status"></p>
+        <p id="hello"></p>
       </form>
     </main>
     <script>
