@@ -23,15 +23,15 @@ app.get("/", (req, res) => {
         display: grid;
         place-items: center;
         font-family: Arial, sans-serif;
-        background: #f4f6f8;
-        color: #1f2933;
+        background: #111827;
+        color: #f9fafb;
       }
       main {
         width: min(520px, calc(100% - 32px));
         padding: 32px;
         border-radius: 12px;
-        background: white;
-        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        background: #1f2937;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
       }
       h1 { margin: 0 0 20px; font-size: 28px; }
       textarea {
@@ -40,9 +40,11 @@ app.get("/", (req, res) => {
         margin-bottom: 12px;
         padding: 12px;
         resize: vertical;
-        border: 1px solid #ccd3da;
+        border: 1px solid #4b5563;
         border-radius: 8px;
         font: inherit;
+        background: #111827;
+        color: #f9fafb;
       }
       textarea:focus { outline: 2px solid #2563eb; border-color: transparent; }
       button {
