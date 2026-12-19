@@ -1,0 +1,11 @@
+# Block specific secret files
+.env
+config/secrets.json
+
+# Block an entire directory
+certs/
+private/
+
+# Block all files with a specific extension
+*.pem
+*.key

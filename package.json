@@ -1,0 +1,27 @@
+{
+  "name": "ai-report-generator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx --watch src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@inngest/ai": "^0.1.8",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.5",
+    "dotenv": "^18.0.8",
+    "express": "^5.3.0",
+    "inngest": "^4.24.0",
+    "node-html-parser": "^9.0.4",
+    "playwright": "^1.64.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}
